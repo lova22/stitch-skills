@@ -1,0 +1,45 @@
+wp_id,type,status,url_path,seo_title,rank_math_focus_keywords,notes
+3,page,publish,/privacy-policy/,Privacy Policy,,"legal template, not legal advice"
+11,page,publish,/,Home,"free crochet patterns,crochet patterns pdf,free crochet pattern library",no Rank Math focus keyword stored; target 'free crochet patterns'; focus keywords changed 2026-12-26 to remove overlaps
+12,page,publish,/blog/,Crochet Tips and Guides,,unknown to Google on 2026-10-25
+13,page,publish,/about/,About Crochet Patterns Co,,byline links here
+14,page,publish,/contact/,Contact,,contact email to confirm
+16,page,publish,/terms-of-use/,Terms of Use,,legal template
+17,page,publish,/cookie-policy/,Cookie Policy,,cookie consent plugin still to add
+18,page,publish,/disclaimer/,Disclaimer,,
+19,page,publish,/copyright/,Copyright and DMCA,,
+63,page,publish,/crochet-hook-size-converter/,"Crochet Hook Size Converter: Free mm, US and UK Tool","crochet hook size converter,crochet stitch calculator,crochet hook conversion",free tool; shortcode [cpco_calculators]; indexed; best early impressions (position about 6)
+41,pattern,publish,/pattern/baby-bunny-amigurumi-crochet-pattern/,"Crochet Bunny Pattern: Free Baby Amigurumi, 18 cm (PDF)","crochet bunny pattern,free crochet bunny pattern,bunny crochet pattern","PDF Baby%20Bunny%20Pattern%20EN%20(1).pdf, 5 pages, 4.8 MB; redesigned 6-page 0.7 MB version built, upload unconfirmed; cats 9+4; level Beginner; media 46 featured, 47 and 45 attached, 44 unused; unknown to Google on 2026-10-25; pins CSV exists"
+42,pattern,publish,/pattern/baby-koala-amigurumi-crochet-pattern/,Koala Crochet Pattern: Free Baby Amigurumi Koala (PDF),"koala crochet pattern,crochet koala pattern free,koala bear crochet pattern","PDF Baby%20Koala%20PDF.pdf, 6 pages, 6.7 MB; cat 9; Intermediate; media 43; no hook size or height in the PDF; unknown to Google on 2026-10-25"
+69,pattern,publish,/pattern/crochet-sheep-pattern-amigurumi/,"Crochet Sheep Pattern: Free Mini Amigurumi, 17 cm (PDF)","crochet sheep pattern,amigurumi sheep pattern,crochet lamb pattern",designer @anastasiya_budaeva (credited); PDF sheep.pdf 21 pages 3.3 MB (redesigned English edition); cat 9; Intermediate; media 70-75; romper row 9 and 'P' stitch to confirm with the designer; indexed
+80,pattern,publish,/pattern/crochet-christmas-van-pattern/,Crochet Christmas Van Pattern: Free 5-Part Holiday Scene,"crochet christmas van pattern,crochet christmas camper pattern,miniature crochet christmas scene",PDF Christmas_Van_Pattern.pdf 8 pages 0.6 MB; cat 6; Intermediate; media 81 (82 duplicate unused); PDF lacks roof instructions (page says so)
+83,pattern,publish,/pattern/crochet-elf-doll-pattern/,"Crochet Elf Doll Pattern: Free Elf Chris, 11 in (PDF)","crochet elf doll pattern,christmas elf crochet pattern,amigurumi elf doll pattern",PDF Elf_Chris_Crochet_Pattern.pdf 27 pages 3.7 MB; cats 9+6; Advanced; media 84
+20,pattern,draft,(draft),Free Teddy Bear Amigurumi Crochet Pattern (PDF + Photos),"teddy bear amigurumi crochet pattern,free crochet teddy bear pattern,amigurumi bear with sweater","THIRD-PARTY (Pupyreva Ksenia, 'no sharing on the Internet'): do not publish; delete or replace"
+22,pattern,draft,(draft),Crochet Doll Pattern: Elara and Chip the Soldier (Free),"crochet doll pattern,elara doll crochet pattern,crochet soldier doll pattern","no PDF, no photo, no designer; rights to confirm; stitch count check (Chip hat row 15)"
+23,post,publish,/crochet-abbreviations-us-uk-terms/,Crochet Abbreviations: Easy US vs UK Terms Chart (2026),"crochet abbreviations,us vs uk crochet terms",guide; indexed; many incoming links
+24,post,publish,/crochet-hook-size-chart/,"Crochet Hook Size Chart: Free mm, US and UK Sizes (2026)","crochet hook size chart,crochet hook sizes mm to us",guide; links to the converter
+25,post,publish,/crochet-yarn-weight-chart/,"Crochet Yarn Weight Chart: Free Names, Gauge, Hooks (2026)","crochet yarn weight chart,yarn weights crochet",guide; indexed
+26,post,publish,/how-to-read-a-crochet-pattern/,How to Read Crochet Patterns: Easy Beginner Guide (2026),"how to read crochet patterns,how to read a crochet pattern,understand crochet pattern instructions",guide; keyword retargeted; focus keywords changed 2026-12-26 to remove overlaps
+31,post,publish,/crochet-christmas-ornaments-guide/,Crochet Christmas Ornaments: Easy Stiffening Guide (2026),"crochet christmas ornaments,stiffen crochet ornaments",guide; seasonal; indexed
+32,post,publish,/amigurumi-for-beginners/,Amigurumi for Beginners: Easy Guide to 4 Key Skills (2026),"amigurumi for beginners,how to crochet amigurumi","guide; links to bunny, koala, sheep and the ornaments guide"
+33,post,publish,/how-to-join-granny-squares/,How to Join Granny Squares: 4 Easy Methods + Sizes (2026),"how to join granny squares,granny square blanket size",guide
+34,post,publish,/crochet-baby-toys-safety-guide/,Crochet Baby Toys Safety: 5 Easy Rules for Safe Gifts (2026),"crochet baby toys safety,safe yarn for crochet baby toys",guide; CPSC link; focus keywords changed 2026-12-26 to remove overlaps
+35,post,publish,/best-yarn-for-crochet-blankets-cushions/,"Best Yarn for Crochet Blankets, Cushions, Dishcloths (2026)","best yarn for crochet blankets,yarn for crochet dishcloths",guide
+36,post,publish,/crochet-hat-size-chart/,Crochet Hat Size Chart: Easy Fit Guide by Age (2026),"crochet hat size chart,crochet hat sizing","guide; 'crawled, currently not indexed' on 2026-10-25; needs more internal links"
+37,post,publish,/crochet-gauge-swatch-guide/,Crochet Gauge Swatch: Easy Guide to Yarn and Fit (2026),"crochet gauge swatch,yarn for crochet clothing",guide; draft posts 86 and 87 overlap its topic
+38,post,publish,/beginner-crochet-stitches/,Beginner Crochet Stitches: 8 Easy Ones to Learn (2026),"beginner crochet stitches,crochet stitches for beginners",guide
+39,post,publish,/how-to-read-crochet-charts/,How to Read Crochet Charts: Easy Symbol Guide (2026),"how to read crochet charts,crochet symbol diagram",guide; draft posts 88 and 89 overlap its topic
+40,post,publish,/how-to-find-good-free-crochet-patterns/,How to Find Good Free Crochet Patterns: 9 Checks (2026),"how to find good free crochet patterns,find free crochet patterns,best free crochet pattern sites","guide; links to bunny, koala, sheep; focus keywords changed 2026-12-26 to remove overlaps"
+86,post,draft,(draft),(no SEO title stored),,created after the last project note in another session; slug crochet-gauge; overlaps post 37
+87,post,draft,(draft),(no SEO title stored),,slug crochet-gauge-too-big-or-too-small; overlaps post 37
+88,post,draft,(draft),(no SEO title stored),,slug crochet-stitch-symbols-chart; overlaps post 39
+89,post,draft,(draft),(no SEO title stored),,slug how-to-read-circular-crochet-diagrams; overlaps post 39
+90,post,draft,(draft),(no SEO title stored),,slug us-vs-uk-crochet-terms; would compete with post 23 (same keyword): merge or retarget
+91,post,publish,/moss-stitch-crochet-tutorial/,Moss Stitch Crochet: Easy Free Tutorial (2026),"moss stitch crochet,moss stitch crochet pattern,crochet moss stitch","tutorial; created after the last project note; target keyword volume 12,100"
+92,post,publish,/how-to-crochet-a-blanket-for-beginners/,How to Crochet a Blanket: 7 Easy Steps for Beginners,"how to crochet a blanket,crochet blanket for beginners,easy crochet blanket",tutorial; created after the last project note
+93,post,publish,/how-to-join-yarn-in-crochet/,How to Join Yarn in Crochet: 5 Easy Methods (2026),"how to join yarn in crochet,crochet magic knot,join yarn crochet",tutorial; created after the last project note
+94,post,publish,/crochet-borders-for-blankets/,Crochet Borders: 4 Easy Edgings for Blankets (2026),"crochet borders,crochet border for blanket,crochet edging",tutorial; created after the last project note
+99,post,publish,/front-post-double-crochet-tutorial/,Front Post Double Crochet: Easy Guide (2026),"front post double crochet,fpdc crochet,back post double crochet",tutorial; created after the last project note
+100,post,publish,/how-to-hold-a-crochet-hook/,How to Hold a Crochet Hook: 2 Easy Grips (2026),"how to hold a crochet hook,crochet hook grip,how to hold yarn crochet",tutorial; created after the last project note
+101,post,publish,/magic-ring-crochet-tutorial/,Magic Ring Crochet: Easy Step-by-Step Guide (2026),"magic ring crochet,magic circle crochet,adjustable ring crochet",tutorial; created after the last project note; supports every amigurumi pattern
+102,post,publish,/crochet-washcloth-for-beginners/,Crochet Washcloth: Easy Beginner Guide (2026),"crochet washcloth,crochet dishcloth,easy crochet washcloth",tutorial; created after the last project note
