@@ -1,5 +1,7 @@
 # crochetpatternsco.com: project memory (read this first)
 
+A complete hand-over pack (architecture, SEO techniques, keywords, content inventory, workflows, rules, prompts, scripts) is in `handoff/` (start with `handoff/00-README.md`; single-file versions `handoff/HANDOFF-CORE.md` and `handoff/FULL-HANDOFF.md`). Before creating any page run `handoff/scripts/check-keyword-conflicts.py`.
+
 Last updated: 2026-10-25. Keep this file short. Put dated progress in `PROJECT-NOTES.md` and read only its last 40 lines.
 
 ## Goal and owner
